@@ -1,0 +1,9 @@
+<a class="back" href="/">← К афише</a>
+<h1 class="page-title">Моя бронь</h1>
+<form class="lookup" action="/booking">
+    <label>Номер бронирования
+        <input name="code" required maxlength="32" value="{{CODE}}" placeholder="Например, SUN-…">
+    </label>
+    <button class="button">Найти →</button>
+</form>
+{{RESULT}}

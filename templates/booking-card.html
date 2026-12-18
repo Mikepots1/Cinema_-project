@@ -1,0 +1,9 @@
+<section class="ticket">
+    <span class="payment-status {{STATUS_CLASS}}">{{STATUS}}</span>
+    {{BOOKING_DETAILS}}
+    {{BOOKING_ACTION}}
+    <form class="cancel-form" method="post" action="/cancel">
+        <input type="hidden" name="code" value="{{CODE}}">
+        <button class="danger">Отменить бронирование</button>
+    </form>
+</section>

@@ -1,0 +1,7 @@
+cinema.exe
+cinema
+build/
+*.obj
+*.o
+bookings.txt
+bookings.tmp
