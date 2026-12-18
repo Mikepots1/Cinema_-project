@@ -1,0 +1,11 @@
+<a class="back" href="/booking?code={{CODE}}">← К брони</a>
+<span class="eyebrow">ШАГ 2 ИЗ 3</span>
+<h1 class="page-title">Оплата бронирования</h1>
+<section class="ticket payment-card">
+    {{BOOKING_DETAILS}}
+    <p>Проверь фильм, дату, время и выбранные места.</p>
+    <form method="post" action="/pay">
+        <input type="hidden" name="code" value="{{CODE}}">
+        <button class="button">Подтвердить оплату <span>{{TOTAL}} ₽ →</span></button>
+    </form>
+</section>
